@@ -84,6 +84,14 @@ Expected summary for the sample data (also saved in `expected/airports_by_countr
 Expected metrics for the sample: 18 read, 2 rejected, 1 duplicate removed, 3 removed
 by type, 12 airports counted, 6 summary rows written.
 
+## Cloud run (AWS EC2)
+The published image was also run on an AWS EC2 instance (Amazon Linux 2023,
+us-east-1) using Docker. The screenshot shows the image from the GitHub Container
+Registry, the pipeline logs and run metrics, the server's hostname, and the summary
+output.
+
+![Pipeline running on EC2](assets/ec2-run.png)
+
 ## Credits
 - Data: OurAirports (https://ourairports.com), public domain.
 - Code: Ben Chapuis, 2026, MIT License.
