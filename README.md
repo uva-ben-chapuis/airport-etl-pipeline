@@ -35,6 +35,17 @@ docker run --rm -v "$(pwd)/data:/app/data" -v "$(pwd)/output:/app/output" airpor
 ```
 On Windows PowerShell use `${PWD}` instead of `$(pwd)`.
 
+## Run the published image (no build needed)
+The image is published on the GitHub Container Registry as version `v1.0.0`
+(also tagged `latest`). It works on both Intel (amd64) and Apple silicon (arm64).
+```bash
+mkdir -p output
+docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/uva-ben-chapuis/airport-etl:v1.0.0
+```
+The sample data is built into the image, so only the output folder needs to be
+mounted. The results appear in `output/`. Package page:
+https://github.com/uva-ben-chapuis?tab=packages
+
 ## Run the tests
 ```bash
 docker run --rm airport-etl python -m pytest
