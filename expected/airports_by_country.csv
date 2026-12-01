@@ -1,0 +1,7 @@
+country_code,country_name,large_airports,medium_airports,small_airports,total_airports
+US,United States,2,1,2,5
+GB,United Kingdom,1,1,0,2
+NA,Namibia,1,0,1,2
+AU,Australia,0,0,1,1
+CA,Canada,0,0,1,1
+DE,Germany,0,1,0,1
